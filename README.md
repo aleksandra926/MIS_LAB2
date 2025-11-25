@@ -1,5 +1,3 @@
-# lab2
-
 # 📱 Recipe App – Explore Meals from Around the World
 
 This Flutter application allows users to discover a wide variety of recipes from different categories using TheMealDB API. The app provides an intuitive interface where users can browse meal categories, explore individual recipes, view detailed instructions, and even generate a random meal suggestion. It is designed to be simple, fast, and user-friendly, offering a smooth experience for anyone interested in cooking or exploring new dishes.
